@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>২০ জিবি ফ্রি এমবি অফার - রেফারেল ক্যাম্পেইন</title>
+  <!-- সুন্দর বাংলা ফন্ট (Hind Siliguri) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --bg-gradient: linear-gradient(135deg, #042f2e 0%, #0f766e 50%, #134e4a 100%);
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --danger: #ef4444;
+      --success: #10b981;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: var(--bg-gradient);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      color: var(--text-main);
+    }
+
+    .app-wrapper {
+      width: 100%;
+      max-width: 430px;
+      background: var(--card-bg);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      animation: slideUp 0.45s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* আকর্ষণীয় ব্যানার */
+    .hero-banner {
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 60%, #065f46 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 28px 20px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      top: -60px;
+      right: -50px;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero-banner h1 {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 6px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-banner p {
+      font-size: 14px;
+      color: #ccfbf1;
+    }
+
+    /* মেইন কনটেন্ট এরিয়া */
+    .card-body {
+      padding: 24px 20px;
+    }
+
+    .step-section {
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .step-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .question-box {
+      text-align: center;
+      padding: 10px 0 6px;
+    }
+
+    .icon-circle {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 16px;
+      background: #f0fdfa;
+      border: 2px solid #99f6e4;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+    }
+
+    .question-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .question-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+
+    /* বাটন */
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(15, 118, 110, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-accent:hover {
+      background: var(--accent-hover);
+    }
+
+    /* ফর্ম ইনপুট */
+    .form-group {
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .input-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .country-code {
+      position: absolute;
+      left: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 15px;
+      border-right: 1px solid var(--border);
+      padding-right: 10px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 13px 14px 13px 68px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.2s;
+      letter-spacing: 0.5px;
+    }
+
+    .form-input:focus {
+      border-color: var(--primary);
+    }
+
+    .form-input.invalid {
+      border-color: var(--danger);
+    }
+
+    .error-text {
+      color: var(--danger);
+      font-size: 13px;
+      margin-top: 6px;
+      display: none;
+    }
+
+    /* রেফারেল ড্যাশবোর্ড */
+    .user-info-bar {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .progress-card {
+      background: #f0fdfa;
+      border: 1px solid #ccfbf1;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .progress-count {
+      color: var(--primary);
+      background: #ffffff;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid #99f6e4;
+      font-size: 14px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 14px;
+      background: #cbd5e1;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #14b8a6, #0f766e);
+      border-radius: 999px;
+      transition: width 0.5s ease;
+    }
+
+    .progress-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    /* শেয়ার লিংক বক্স */
+    .share-box {
+      margin-bottom: 16px;
+    }
+
+    .share-link-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .share-link-input {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #f8fafc;
+      font-size: 13px;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .btn-copy {
+      width: auto;
+      padding: 10px 14px;
+      font-size: 14px;
+      border-radius: 10px;
+      background: #1e293b;
+      color: #ffffff;
+    }
+
+    .btn-copy:hover {
+      background: #0f172a;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #ffffff;
+      font-size: 15px;
+      padding: 12px;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+    }
+
+    .btn-facebook {
+      background: #1877f2;
+      color: #ffffff;
+      font-size: 15px;
+      padding: 12px;
+    }
+
+    .btn-facebook:hover {
+      background: #1464d0;
+    }
+
+    /* ক্লেইম স্ক্রিন */
+    .claim-box {
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    .claim-success-msg {
+      display: none;
+      margin-top: 16px;
+      padding: 14px;
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      border-radius: 12px;
+      color: #065f46;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* অ্যাড পপআপ মডাল (Interstitial Ad Modal) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 9999;
+    }
+
+    .modal-overlay.show {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 390px;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    .spinner {
+      width: 48px;
+      height: 48px;
+      border: 4px solid #e2e8f0;
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      animation: spin 0.9s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .modal-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .modal-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .ad-slot-box {
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 12px;
+      margin-bottom: 18px;
+      min-height: 110px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .timer-badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #b45309;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .btn-close-ad {
+      background: #e2e8f0;
+      color: #475569;
+      cursor: not-allowed;
+    }
+
+    .btn-close-ad.ready {
+      background: var(--danger);
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    .btn-close-ad.ready:hover {
+      background: #dc2626;
+    }
+
+    /* ছোট লিংক/রিসেট বাটন */
+    .text-link-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+      margin-top: 14px;
+      display: inline-block;
+    }
+
+    /* ফুটার ডিসক্লেইমার */
+    .disclaimer-footer {
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      padding: 12px 18px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* টোস্ট নোটিফিকেশন */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      transition: all 0.3s ease;
+      z-index: 10000;
+      white-space: nowrap;
+      max-width: 90%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-wrapper">
+    <!-- টপ ব্যানার -->
+    <header class="hero-banner">
+      <span class="badge-pill">স্পেশাল ইন্টারনেট ক্যাম্পেইন</span>
+      <h1>২০ জিবি ফ্রি এমবি অফার</h1>
+      <p>সকল প্রিপেইড ও পোস্টপেইড গ্রাহকদের জন্য</p>
+    </header>
+
+    <main class="card-body">
+      <!-- ধাপ ১: ওয়েলকাম / হোম স্ক্রিন -->
+      <section id="step-welcome" class="step-section active">
+        <div class="question-box">
+          <div class="icon-circle">🎁</div>
+          <h2 class="question-title">আপনি কি ফ্রি এমবি নিতে চান?</h2>
+          <p class="question-sub">
+            সহজ কয়েকটি ধাপ পূরণ করে জিতে নিন ২০ জিবি পর্যন্ত হাই-স্পিড ইন্টারনেট বোনাস।
+          </p>
+          <button id="btn-yes" class="btn btn-primary">হ্যাঁ, আমি নিতে চাই</button>
+
+          <div id="existing-user-link" style="display: none;">
+            <button id="btn-go-dashboard" class="text-link-btn">
+              আগেই রেজিস্ট্রেশন করেছেন? আপনার প্রোগ্রেস দেখুন
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ধাপ ২: ফোন নাম্বার সাবমিট -->
+      <section id="step-phone" class="step-section">
+        <div class="question-box" style="text-align: left;">
+          <h2 class="question-title" style="text-align: center;">আপনার মোবাইল নাম্বার দিন</h2>
+          <p class="question-sub" style="text-align: center;">
+            যে নাম্বারে আপনি ২০ জিবি ফ্রি এমবি নিতে চান তা নিচে সঠিকভাবে লিখুন।
+          </p>
+
+          <form id="phone-form" novalidate>
+            <div class="form-group">
+              <label for="phone-input" class="form-label">মোবাইল নাম্বার (১১ ডিজিট)</label>
+              <div class="input-wrapper">
+                <span class="country-code">+88</span>
+                <input
+                  type="tel"
+                  id="phone-input"
+                  class="form-input"
+                  placeholder="017XXXXXXXX"
+                  maxlength="11"
+                  inputmode="numeric"
+                  required
+                />
+              </div>
+              <div id="phone-error" class="error-text">
+                অনুগ্রহ করে সঠিক ১১ ডিজিটের বাংলাদেশি মোবাইল নাম্বার দিন (যেমন: 017XXXXXXXX)।
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">সাবমিট করুন</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ধাপ ৩/৪: রেফারেল কাউন্টার ও শেয়ার স্ক্রিন -->
+      <section id="step-referral" class="step-section">
+        <div class="user-info-bar">
+          <span>নাম্বার: <strong id="display-phone">017XXXXXXXX</strong></span>
+          <span style="color: var(--success); font-weight: 600;">● সক্রিয়</span>
+        </div>
+
+        <div class="progress-card">
+          <div class="progress-header">
+            <span>রেফারেল প্রোগ্রেস</span>
+            <span id="progress-text" class="progress-count">০ / ২০</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <p class="progress-note">
+            অফারটি আনলক করতে আপনার ইউনিক লিংকটি বন্ধুদের সাথে শেয়ার করুন। ২০ জন আপনার লিংকে ক্লিক করলেই ২০ জিবি এমবি ক্লেইম করতে পারবেন।
+          </p>
+        </div>
+
+        <div class="share-box">
+          <label class="form-label" style="font-size: 14px;">আপনার ইউনিক শেয়ার লিংক:</label>
+          <div class="share-link-row">
+            <input type="text" id="share-link-input" class="share-link-input" readonly />
+            <button id="btn-copy" class="btn btn-copy" type="button">কপি লিংক</button>
+          </div>
+        </div>
+
+        <div class="social-grid">
+          <button id="btn-whatsapp" class="btn btn-whatsapp" type="button">WhatsApp শেয়ার</button>
+          <button id="btn-facebook" class="btn btn-facebook" type="button">Facebook শেয়ার</button>
+        </div>
+
+        <div style="text-align: center;">
+          <button id="btn-reset-demo" class="text-link-btn" type="button">
+            অন্য নাম্বার দিয়ে আবার চেষ্টা করুন
+          </button>
+        </div>
+      </section>
+
+      <!-- ধাপ ৫: ২০/২০ পূর্ণ হলে ক্লেইম স্ক্রিন -->
+      <section id="step-claim" class="step-section">
+        <div class="claim-box">
+          <div class="icon-circle" style="background: #fef3c7; border-color: #fcd34d;">🎉</div>
+          <h2 class="question-title">অভিনন্দন!</h2>
+          <p class="question-sub">
+            আপনার ২০টি রেফারেল সফলভাবে সম্পন্ন হয়েছে (<strong id="claim-phone-display"></strong>)। এখন আপনি আপনার বোনাস ডাটা ক্লেইম করতে পারবেন।
+          </p>
+
+          <button id="btn-claim-offer" class="btn btn-accent">২০ জিবি এমবি ক্লেইম করুন</button>
+
+          <div id="claim-success-msg" class="claim-success-msg">
+            আপনার ক্লেইম রিকোয়েস্ট গ্রহণ করা হয়েছে! (এটি একটি ডেমো প্রোটোটাইপ, তাই কোনো বাস্তব এমবি রিচার্জ হবে না)।
+          </div>
+
+          <button id="btn-reset-from-claim" class="text-link-btn" type="button">
+            হোম স্ক্রিনে ফিরে যান
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ডিসক্লেইমার -->
+    <footer class="disclaimer-footer">
+      <strong>ডিসক্লেইমার:</strong> এটি একটি UI/রেফারেল ফ্লো প্রোটোটাইপ ডেমো। ভিন্ন ভিন্ন ডিভাইসে আসল রেফারেল কাউন্ট সিঙ্ক করতে ব্যাকএন্ড সার্ভার প্রয়োজন।
+    </footer>
+  </div>
+
+  <!-- ইন্টারস্টিশিয়াল অ্যাড পপআপ মডাল -->
+  <div id="ad-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="spinner"></div>
+      <h3 class="modal-title">আপনার অফারটি প্রস্তুত হচ্ছে...</h3>
+      <p class="modal-subtitle">কিছুক্ষণের মধ্যে অফার পাবেন। অনুগ্রহ করে অপেক্ষা করুন।</p>
+
+      <div id="ad-container" class="ad-slot-box">
+        <span>স্পন্সরড বিজ্ঞাপন লোড হচ্ছে...</span>
+        <small style="margin-top: 4px; color: #94a3b8;">(Ad Space)</small>
+      </div>
+
+      <div id="ad-timer-badge" class="timer-badge">অপেক্ষা করুন: ৫ সেকেন্ড</div>
+
+      <button id="btn-close-ad" class="btn btn-close-ad" disabled>অ্যাড কাটুন (৫)</button>
+    </div>
+  </div>
+
+  <!-- টোস্ট নোটিফিকেশন -->
+  <div id="toast" class="toast"></div>
+
+  <script>
+    (function () {
+      const TARGET_REFERRALS = 20;
+      const STORAGE_KEYS = {
+        USER_PHONE: 'mb_campaign_user_phone',
+        USER_ID: 'mb_campaign_user_id',
+        REF_COUNTS: 'mb_campaign_ref_counts'
+      };
+
+      // DOM এলিমেন্টসমূহ
+      const sections = {
+        welcome: document.getElementById('step-welcome'),
+        phone: document.getElementById('step-phone'),
+        referral: document.getElementById('step-referral'),
+        claim: document.getElementById('step-claim')
+      };
+
+      const btnYes = document.getElementById('btn-yes');
+      const existingUserLink = document.getElementById('existing-user-link');
+      const btnGoDashboard = document.getElementById('btn-go-dashboard');
+
+      const phoneForm = document.getElementById('phone-form');
+      const phoneInput = document.getElementById('phone-input');
+      const phoneError = document.getElementById('phone-error');
+
+      const adModal = document.getElementById('ad-modal');
+      const adTimerBadge = document.getElementById('ad-timer-badge');
+      const btnCloseAd = document.getElementById('btn-close-ad');
+
+      const displayPhone = document.getElementById('display-phone');
+      const progressText = document.getElementById('progress-text');
+      const progressFill = document.getElementById('progress-fill');
+      const shareLinkInput = document.getElementById('share-link-input');
+
+      const btnCopy = document.getElementById('btn-copy');
+      const btnWhatsapp = document.getElementById('btn-whatsapp');
+      const btnFacebook = document.getElementById('btn-facebook');
+      const btnResetDemo = document.getElementById('btn-reset-demo');
+
+      const claimPhoneDisplay = document.getElementById('claim-phone-display');
+      const btnClaimOffer = document.getElementById('btn-claim-offer');
+      const claimSuccessMsg = document.getElementById('claim-success-msg');
+      const btnResetFromClaim = document.getElementById('btn-reset-from-claim');
+
+      const toastEl = document.getElementById('toast');
+
+      let adScriptLoaded = false;
+      let countdownInterval = null;
+      let toastTimeout = null;
+
+      // ইংরেজি সংখ্যাকে বাংলায় রূপান্তর
+      function toBanglaDigits(num) {
+        return String(num).replace(/\d/g, (d) => '০১২৩৪৫৬৭৮৯'[d]);
+      }
+
+      // টোস্ট মেসেজ দেখানো
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 3000);
+      }
+
+      // স্ক্রিন পরিবর্তন
+      function showStep(stepName) {
+        Object.keys(sections).forEach((key) => {
+          sections[key].classList.toggle('active', key === stepName);
+        });
+      }
+
+      // localStorage থেকে রেফারেল ডাটা পড়া/লেখা
+      function getRefCounts() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEYS.REF_COUNTS)) || {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveRefCounts(counts) {
+        try {
+          localStorage.setItem(STORAGE_KEYS.REF_COUNTS, JSON.stringify(counts));
+        } catch (e) {
+          console.error('localStorage error:', e);
+        }
+      }
+
+      // ফোন নাম্বার থেকে ইউনিক রেফারেল আইডি তৈরি
+      function generateRefId(phone) {
+        return 'MB' + phone.slice(-8);
+      }
+
+      // শেয়ারযোগ্য ইউনিক লিংক তৈরি
+      function buildShareLink(refId) {
+        const baseUrl = window.location.href.split('?')[0];
+        return `${baseUrl}?ref=${encodeURIComponent(refId)}`;
+      }
+
+      // বাংলাদেশি মোবাইল নাম্বার ভ্যালিডেশন
+      function validateBDPhone(rawInput) {
+        let cleaned = rawInput.replace(/[\s\-]/g, '');
+        if (cleaned.startsWith('+88')) cleaned = cleaned.slice(3);
+        else if (cleaned.startsWith('88')) cleaned = cleaned.slice(2);
+
+        const bdRegex = /^01[3-9]\d{8}$/;
+        return bdRegex.test(cleaned) ? cleaned : null;
+      }
+
+      // আপনার দেওয়া অ্যাড স্ক্রিপ্ট ইনজেক্ট করা (নাম্বার সাবমিটের পর)
+      function loadUserAdScript() {
+        if (adScriptLoaded) return;
+        const script = document.createElement('script');
+        script.src = 'https://quge5.com/88/tag.min.js';
+        script.setAttribute('data-zone', '325787');
+        script.async = true;
+        script.setAttribute('data-cfasync', 'false');
+        document.body.appendChild(script);
+        adScriptLoaded = true;
+      }
+
+      // ইন্টারস্টিশিয়াল অ্যাড পপআপ দেখানো
+      function openAdPopup() {
+        let secondsLeft = 5;
+        btnCloseAd.disabled = true;
+        btnCloseAd.classList.remove('ready');
+        btnCloseAd.textContent = `অ্যাড কাটুন (${toBanglaDigits(secondsLeft)})`;
+        adTimerBadge.textContent = `অপেক্ষা করুন: ${toBanglaDigits(secondsLeft)} সেকেন্ড`;
+
+        adModal.classList.add('show');
+
+        // নাম্বার সাবমিট করার পরই অ্যাড স্ক্রিপ্ট লোড হবে
+        loadUserAdScript();
+
+        clearInterval(countdownInterval);
+        countdownInterval = setInterval(() => {
+          secondsLeft -= 1;
+          if (secondsLeft > 0) {
+            btnCloseAd.textContent = `অ্যাড কাটুন (${toBanglaDigits(secondsLeft)})`;
+            adTimerBadge.textContent = `অপেক্ষা করুন: ${toBanglaDigits(secondsLeft)} সেকেন্ড`;
+          } else {
+            clearInterval(countdownInterval);
+            btnCloseAd.disabled = false;
+            btnCloseAd.classList.add('ready');
+            btnCloseAd.textContent = 'অ্যাড কাটুন ✕';
+            adTimerBadge.textContent = 'আপনি এখন অফার ড্যাশবোর্ডে যেতে পারেন';
+          }
+        }, 1000);
+      }
+
+      // রেফারেল ড্যাশবোর্ড আপডেট করা
+      function renderUserProgress() {
+        const phone = localStorage.getItem(STORAGE_KEYS.USER_PHONE);
+        const refId = localStorage.getItem(STORAGE_KEYS.USER_ID);
+        if (!phone || !refId) return;
+
+        const counts = getRefCounts();
+        const currentCount = Math.min(counts[refId] || 0, TARGET_REFERRALS);
+        const percent = (currentCount / TARGET_REFERRALS) * 100;
+
+        if (currentCount >= TARGET_REFERRALS) {
+          claimPhoneDisplay.textContent = phone;
+          showStep('claim');
+          return;
+        }
+
+        displayPhone.textContent = phone;
+        progressText.textContent = `${toBanglaDigits(currentCount)} / ${toBanglaDigits(TARGET_REFERRALS)}`;
+        progressFill.style.width = `${percent}%`;
+        shareLinkInput.value = buildShareLink(refId);
+        showStep('referral');
+      }
+
+      // URL থেকে ?ref= প্যারামিটার চেক ও ক্লিক কাউন্ট বাড়ানো
+      function handleIncomingReferral() {
+        const params = new URLSearchParams(window.location.search);
+        const refParam = params.get('ref');
+
+        if (refParam && refParam.trim() !== '') {
+          const cleanRef = refParam.trim();
+          const counts = getRefCounts();
+          counts[cleanRef] = (counts[cleanRef] || 0) + 1;
+          saveRefCounts(counts);
+
+          showToast('রেফারেল লিংকে ভিজিট করার জন্য ধন্যবাদ!');
+
+          // আগে থেকেই ইউজার থাকলে ড্যাশবোর্ডে যাওয়ার অপশন দেখানো
+          if (localStorage.getItem(STORAGE_KEYS.USER_ID)) {
+            existingUserLink.style.display = 'block';
+          }
+          showStep('welcome');
+          return true;
+        }
+        return false;
+      }
+
+      // ইভেন্ট লিসেনারসমূহ
+      btnYes.addEventListener('click', () => {
+        showStep('phone');
+        setTimeout(() => phoneInput.focus(), 100);
+      });
+
+      btnGoDashboard.addEventListener('click', () => {
+        renderUserProgress();
+      });
+
+      phoneInput.addEventListener('input', () => {
+        phoneInput.classList.remove('invalid');
+        phoneError.style.display = 'none';
+      });
+
+      phoneForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const validPhone = validateBDPhone(phoneInput.value);
+
+        if (!validPhone) {
+          phoneInput.classList.add('invalid');
+          phoneError.style.display = 'block';
+          showToast('সঠিক ১১ ডিজিটের মোবাইল নাম্বার দিন');
+          return;
+        }
+
+        const refId = generateRefId(validPhone);
+        localStorage.setItem(STORAGE_KEYS.USER_PHONE, validPhone);
+        localStorage.setItem(STORAGE_KEYS.USER_ID, refId);
+
+        // ইউজারের এন্ট্রি না থাকলে ০ দিয়ে শুরু
+        const counts = getRefCounts();
+        if (typeof counts[refId] !== 'number') {
+          counts[refId] = 0;
+          saveRefCounts(counts);
+        }
+
+        openAdPopup();
+      });
+
+      btnCloseAd.addEventListener('click', () => {
+        if (btnCloseAd.disabled) return;
+        adModal.classList.remove('show');
+        renderUserProgress();
+        showToast('অফার ড্যাশবোর্ড আনলক হয়েছে!');
+      });
+
+      // কপি লিংক বাটন
+      btnCopy.addEventListener('click', async () => {
+        const link = shareLinkInput.value;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(link);
+          } else {
+            shareLinkInput.select();
+            document.execCommand('copy');
+          }
+          showToast('রেফারেল লিংক কপি হয়েছে!');
+        } catch (err) {
+          showToast('লিংক কপি করা যায়নি, ম্যানুয়ালি কপি করুন');
+        }
+      });
+
+      // WhatsApp শেয়ার
+      btnWhatsapp.addEventListener('click', () => {
+        const link = shareLinkInput.value;
+        const msg = `আমি ২০ জিবি ফ্রি এমবি অফারে অংশ নিয়েছি! তুমিও নিতে চাইলে নিচের লিংকে ক্লিক করো:\n${link}`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      });
+
+      // Facebook শেয়ার
+      btnFacebook.addEventListener('click', () => {
+        const link = shareLinkInput.value;
+        window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`, '_blank', 'noopener');
+      });
+
+      // ক্লেইম বাটন
+      btnClaimOffer.addEventListener('click', () => {
+        claimSuccessMsg.style.display = 'block';
+        btnClaimOffer.disabled = true;
+        btnClaimOffer.textContent = 'ক্লেইম সম্পন্ন হয়েছে ✓';
+        showToast('২০ জিবি এমবি ক্লেইম রিকোয়েস্ট সফল হয়েছে!');
+      });
+
+      // ডেমো রিসেট
+      function resetCurrentUser() {
+        localStorage.removeItem(STORAGE_KEYS.USER_PHONE);
+        localStorage.removeItem(STORAGE_KEYS.USER_ID);
+        phoneInput.value = '';
+        claimSuccessMsg.style.display = 'none';
+        btnClaimOffer.disabled = false;
+        btnClaimOffer.textContent = '২০ জিবি এমবি ক্লেইম করুন';
+        existingUserLink.style.display = 'none';
+        // URL থেকে ?ref= ক্লিন করা
+        if (window.location.search) {
+          window.history.replaceState({}, document.title, window.location.pathname);
+        }
+        showStep('welcome');
+      }
+
+      btnResetDemo.addEventListener('click', resetCurrentUser);
+      btnResetFromClaim.addEventListener('click', resetCurrentUser);
+
+      // অন্য ট্যাবে রেফারেল লিংক ওপেন করলে এই ট্যাবেও লাইভ আপডেট হবে
+      window.addEventListener('storage', (e) => {
+        if (e.key === STORAGE_KEYS.REF_COUNTS) {
+          if (sections.referral.classList.contains('active') || sections.claim.classList.contains('active')) {
+            renderUserProgress();
+          }
+        }
+      });
+
+      // পেজ লোড ইনিশিয়ালাইজেশন
+      const hasIncomingRef = handleIncomingReferral();
+      if (!hasIncomingRef && localStorage.getItem(STORAGE_KEYS.USER_ID)) {
+        renderUserProgress();
+      }
+    })();
+  </script>
+</body>
+</html>
